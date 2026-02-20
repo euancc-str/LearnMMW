@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Learn MMW</string>
+    <string name="description">Description..</string>
+    <string name="backButtonForClickImage1">Back</string>
+    <string name="proceedButton">Proceed to lesson</string>
+    <string name="lesson_1_the_nature_of_mathtematics">lesson 1: the nature of mathematics</string>
+    <string name="mathworld">MATHWORLD</string>
+    <string name="unit_1_the_nature_of_mathematics">UNIT 1: THE NATURE OF MATHEMATICS</string>
+    <string name="unit_2_patterns_and_regularities_in_nature">UNIT 2: MATHEMATICAL LANGUAGE AND SYMBOLS</string>
+    <string name="unit_3_mathematical_language_and_symbols">UNIT 3: THE LANGUAGE OF RELATIONS AND FUNCTIONS</string>
+    <string name="unit_4_problem_solving_and_reasoning">UNIT 4: THE NATURE OF MATHEMATICS</string>
+    <string name="unit_5_mathematics_in_the_modern_world">UNIT 5: MATHEMATICS AS A TOOL</string>
+    <string name="unit_6_graphs_functions_and_applications">UNIT 6: MATHEMATICS AS A TOOL(1)</string>
+    <string name="unit_7_financial_mathematics">UNIT 7: MATHEMATiCS AS A TOOL (2)</string>
+    <string name="unit_8_voting_and_apportionment">UNIT 8: </string>
+    <string name="unit_9_graph_theory_and_networks">UNIT 9:  </string>
+    <string name="unit_10_mathematics_of_growth">UNIT 10:  </string>
+    <string name="back">Back</string>
+</resources>

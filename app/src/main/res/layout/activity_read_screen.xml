@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".readScreen">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout2"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="1dp"
+        android:layout_marginTop="1dp"
+        android:layout_marginEnd="1dp"
+        android:layout_marginBottom="1dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/textView4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:text="@string/mathworld"
+            android:textSize="34sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ScrollView
+            android:id="@+id/scrollView2"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="8dp"
+            android:layout_marginBottom="8dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView4">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <Button
+                    android:id="@+id/id_read_unit1_btn"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/unit_1_the_nature_of_mathematics"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:layout_editor_absoluteX="192dp" />
+
+                <Button
+                    android:id="@+id/id_read_unit2_btn"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/unit_2_patterns_and_regularities_in_nature"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:layout_editor_absoluteX="192dp" />
+
+                <Button
+                    android:id="@+id/id_read_unit3_btn"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/unit_3_mathematical_language_and_symbols"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:layout_editor_absoluteX="192dp" />
+
+                <Button
+                    android:id="@+id/id_read_unit4_btn"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/unit_4_problem_solving_and_reasoning"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:layout_editor_absoluteX="192dp" />
+
+                <Button
+                    android:id="@+id/id_read_unit5_btn"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/unit_5_mathematics_in_the_modern_world"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:layout_editor_absoluteX="192dp" />
+
+                <Button
+                    android:id="@+id/id_read_unit6_btn"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/unit_6_graphs_functions_and_applications"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:layout_editor_absoluteX="192dp" />
+
+                <Button
+                    android:id="@+id/id_read_unit7_btn"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/unit_7_financial_mathematics"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:layout_editor_absoluteX="192dp" />
+
+                <Button
+                    android:id="@+id/id_read_unit8_btn"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:backgroundTint="#ADA5A5"
+                    android:text="@string/unit_8_voting_and_apportionment"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:layout_editor_absoluteX="192dp" />
+
+                <Button
+                    android:id="@+id/id_read_unit9_btn"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/unit_9_graph_theory_and_networks"
+                    android:backgroundTint="#ADA5A5"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:layout_editor_absoluteX="192dp" />
+
+                <Button
+                    android:id="@+id/id_read_unit10_btn"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:backgroundTint="#ADA5A5"
+                    android:text="@string/unit_10_mathematics_of_growth"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:layout_editor_absoluteX="192dp" />
+
+            </LinearLayout>
+        </ScrollView>
+
+        <Button
+            android:id="@+id/id_read_back_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="16dp"
+            android:text="@string/back"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
